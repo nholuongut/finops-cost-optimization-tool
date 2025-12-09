@@ -1,0 +1,26 @@
+# Frontend only for ngui
+ngui/             @nholuongut/ui
+
+# Backend for other directories
+auth/             @nholuongut/backend
+bi_exporter/      @nholuongut/backend
+bumischeduler/    @nholuongut/backend
+bumiworker/       @nholuongut/backend
+diproxy/          @nholuongut/backend
+diworker/         @nholuongut/backend
+docker_images/    @nholuongut/backend
+gemini/           @nholuongut/backend
+herald/           @nholuongut/backend
+insider/          @nholuongut/backend
+jira_bus/         @nholuongut/backend
+jira_ui/          @nholuongut/backend
+katara/           @nholuongut/backend
+keeper/           @nholuongut/backend
+metroculus/       @nholuongut/backend
+optscale_client/  @nholuongut/backend
+optscale-deploy/  @nholuongut/backend
+rest_api/         @nholuongut/backend
+risp/             @nholuongut/backend
+slacker/          @nholuongut/backend
+tools/            @nholuongut/backend
+trapper/          @nholuongut/backend

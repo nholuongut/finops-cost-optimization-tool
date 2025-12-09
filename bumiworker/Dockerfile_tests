@@ -1,0 +1,7 @@
+ARG BUILDTAG=build
+FROM bumiworker:${BUILDTAG}
+MAINTAINER Nho Luong <luongutnho@hotmail.com>
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /bin/
+
+COPY bumiworker/pyproject.toml bumiworker/uv.lock bumiworker/.pylintrc ./bumiworker/
+RUN uv --project bumiworker sync --locked
